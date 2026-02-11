@@ -46,6 +46,9 @@ Administradores, Ingenieros de obra, Jefes de proyecto y personal administrativo
 * **Software:** Navegadores web modernos, servicios de IA (NLP), Bases de datos internas.
 * **Hardware:** Dispositivos móviles (clientes) y Computadores de escritorio/portátiles (personal interno).
 
+#### Diagrama de Contexto
+*(PEGAR IMAGEN)*
+
 ### 1.4 Descripción del proceso de interacción
 
 **Interacción del cliente externo:**
@@ -127,13 +130,13 @@ Administradores, Ingenieros de obra, Jefes de proyecto y personal administrativo
 ## 3. User Story Mapping y Backlog del Producto
 
 ### 3.1 Story Mapping
-*(Insertar imagen o enlace al Story Map en Miro/Canva aquí)*
+*(AGREGAR IMAGEN DEL STORY MAPPING)*
 
 ### 3.2 Backlog
-* [Enlace al Backlog en GitHub Projects/Jira](#) *(Insertar link real)*
+* [Enlace al Backlog del Proyecto](https://github.com/users/JLopera10/projects/3)
 
 ### 3.3 Sprint 1 Planning
-*(Detallar las historias seleccionadas para el Sprint 1 aquí)*
+*(AGREGAR REPRESENTACIÓN TEXTUAL DEL BACKLOG)*
 
 ---
 
@@ -149,17 +152,18 @@ Administradores, Ingenieros de obra, Jefes de proyecto y personal administrativo
 *(Insertar diagramas de clases o entidad-relación aquí)*
 
 ### 4.4 Descripción de los componentes
-*(Describir tecnologías: Django, React, SQL, Gemini API, etc.)*
+*(Pendiente de definición)*
 
 ### 4.5 Diagrama de componentes del sistema
-*(Insertar diagrama de arquitectura aquí)*
+*(AGREGAR IMAGEN DE LA ARQUITECTURA)*
 
 ---
 
 ## 5. Diseño de Interfaces
 
 ### 5.1 Prototipo
-*(Insertar enlace al prototipo interactivo o capturas de pantalla)*
+* [Prototipo Visual del Programa en Figma](https://www.figma.com/make/6OVD5TgVuC7R8EJExe8lyD/Estructura-de-p%C3%A1gina-web?fullscreen=1&t=VgUkgcGOiSuBtrZp-1)
+*(AGREGAR IMAGENES DEL PROTOTIPO)*
 
 ### 5.2 Prueba de prototipo
 
