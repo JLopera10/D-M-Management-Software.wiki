@@ -47,7 +47,6 @@ Administradores, Ingenieros de obra, Jefes de proyecto y personal administrativo
 * **Hardware:** Dispositivos móviles (clientes) y Computadores de escritorio/portátiles (personal interno).
 
 #### Diagrama de Contexto
-* 
 <img width="1879" height="1211" alt="image" src="https://github.com/user-attachments/assets/633da367-4752-4ad3-881b-013d132b5ac6" />
 
 
@@ -207,7 +206,8 @@ Los siguientes requisitos definen la calidad y las restricciones de la solución
 *(Pendiente de definición)*
 
 ### 4.5 Diagrama de componentes del sistema
-*(AGREGAR IMAGEN DE LA ARQUITECTURA)*
+![IMG_20260209_140347](https://github.com/user-attachments/assets/2c85552f-8890-46e8-aa2c-17b137dbe432)
+
 
 ---
 
