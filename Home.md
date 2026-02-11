@@ -146,23 +146,23 @@ Administradores, Ingenieros de obra, Jefes de proyecto y personal administrativo
 ### 4.1 Alcance
 El alcance del Producto Mínimo Viable (MVP) se ha definido para abordar directamente el problema de comunicación y la ineficiencia en la gestión inicial de requerimientos de **D&M Industrias Metálicas**. El MVP se enfocará en el flujo primario **Cliente Externo-Administrador**.
 
-## A. Inclusión en el MVP (Fase 1: Enfoque en Comunicación y Solicitudes)
+#### A. Inclusión en el MVP (Fase 1: Enfoque en Comunicación y Solicitudes)
 
 El MVP incluirá los siguientes módulos y funcionalidades, basados en los Requisitos Funcionales (RF):
 
-### Módulo de Clientes
+#### Módulo de Clientes
 * **Visualización de Portafolio y Servicios:** El cliente podrá consultar proyectos realizados y servicios ofrecidos (RF1, RF2).
 * **Chatbot de Recolección de Datos:** Implementación del chatbot basado en IA como canal de contacto para recolectar información esencial del proyecto (tipo de obra, dimensiones, etc.) (RF3, RF4).
 * **Almacenamiento de solicitudes:** Capacidad para almacenar y centralizar todas las solicitudes generadas por el chatbot (RF5).
 
-### Módulo de Gestión Administrativa
+#### Módulo de Gestión Administrativa
 * **Autenticación y Roles:** Implementación del sistema de inicio de sesión con manejo de roles, inicialmente para el rol de Administrador (RF14, RF15, RF16).
 * **Gestión de Solicitudes:** El Administrador podrá consultar y gestionar las solicitudes recibidas del chatbot (RF20).
 * **Cotización Manual:** El sistema permitirá al Administrador editar y aprobar cotizaciones generadas manualmente o con base en la información inicial del chatbot, así como su envío al cliente (RF7, RF8).
 * **Gestión de Información General:** Funcionalidades para la actualización del portafolio y la información empresarial (RF18, RF19).
 
 ### 4.2 Dimensiones del sistema y Requisitos no funcionales
-## Dimensiones del Sistema (Escenarios de Uso)
+#### Dimensiones del Sistema (Escenarios de Uso)
 
 | Dimensión | Medida Estimada | Justificación |
 | :---: | :---: | :---: |
@@ -175,26 +175,26 @@ El MVP incluirá los siguientes módulos y funcionalidades, basados en los Requi
 
 ---
 
-## Requisitos No Funcionales (RNF)
+#### Requisitos No Funcionales (RNF)
 
 Los siguientes requisitos definen la calidad y las restricciones de la solución, siendo prioritarios para el MVP:
 
-### 1. Rendimiento y Eficiencia
+##### 1. Rendimiento y Eficiencia
 
 *   **RNF1: Tiempos de Carga:** Todas las páginas de consulta de portafolio y servicios deben cargar en un máximo de **3 segundos** bajo condiciones de tráfico normales.
 *   **RNF2: Latencia de Procesamiento:** El tiempo de procesamiento de las solicitudes de cotización (incluso las manuales) y la consulta de listados internos no debe superar los **5 segundos**.
 
-### 2. Seguridad
+##### 2. Seguridad
 
 *   **RNF4: Protección de Datos:** Toda la información sensible (datos de clientes, cotizaciones, información de proyectos) debe almacenarse cifrada y transmitirse mediante protocolos seguros (HTTPS).
 *   **RNF5: Manejo de Roles:** El sistema debe aplicar una restricción estricta de funcionalidades según el rol del usuario (Administrador vs. Operativo), cumpliendo con RF16.
 
-### 3. Usabilidad
+##### 3. Usabilidad
 
 *   **RNF6: Experiencia del Cliente:** El *chatbot* y el módulo de portafolio deben ser intuitivos y fáciles de usar en cualquier navegador web moderno, con especial atención a la experiencia en **dispositivos móviles**.
 *   **RNF7: Flujo Administrativo:** La interfaz interna para la gestión de solicitudes y cotizaciones debe ser clara y permitir al Administrador completar sus tareas con el mínimo número de pasos.
 
-### 4. Escalabilidad y Mantenibilidad
+##### 4. Escalabilidad y Mantenibilidad
 
 *   **RNF8: Escalabilidad Horizontal:** La arquitectura debe diseñarse para permitir el escalado de componentes (servidores de aplicación, base de datos) que soporten el crecimiento futuro de usuarios y el desarrollo de módulos adicionales (ej. módulo operativo completo).
 *   **RNF9: Mantenibilidad del Código:** El código debe seguir estándares de desarrollo, utilizar una arquitectura modular y estar debidamente documentado, para facilitar la corrección de errores y la incorporación de las funcionalidades excluidas del MVP.
