@@ -465,7 +465,28 @@ Los siguientes requisitos definen la calidad y las restricciones de la solución
 *   **RNF9: Mantenibilidad del Código:** El código debe seguir estándares de desarrollo, utilizar una arquitectura modular y estar debidamente documentado, para facilitar la corrección de errores y la incorporación de las funcionalidades excluidas del MVP.
 
 ### 4.3 Modelado del dominio
-*(Insertar diagramas de clases o entidad-relación aquí)*
+## Principales entidades del dominio
+
+* **Cliente:** Representa a la persona natural o jurídica que interactúa con la plataforma para consultar el portafolio o solicitar servicios. Almacena información básica de contacto y el historial de sus interacciones con el chatbot.
+* **Solicitud de Proyecto:** Es la entidad generada inicialmente por el Chatbot. Contiene los requerimientos preliminares captados (tipo de obra, dimensiones estimadas, ubicación y presupuesto) y sirve como base para la creación de una cotización.
+* **Cotización:** Documento formal generado a partir de una solicitud. Incluye el desglose de costos, tiempos estimados de ejecución y términos comerciales. Puede estar en estado: *Pendiente, Aprobada o Rechazada*.
+* **Obra / Proyecto:** Representa un contrato en ejecución o finalizado. Está vinculado a un cliente y contiene el registro de actividades, materiales y el estado actual del avance.
+* **Empleado / Personal:** Entidad que representa al talento humano de la empresa (Ingenieros, personal operativo, administrativos). Se utiliza para la asignación de responsabilidades dentro de las obras.
+* **Usuario:** Entidad transversal que gestiona el acceso al sistema mediante credenciales y define los permisos a través de Roles (Administrador, Operativo).
+
+---
+
+## Diagrama de Clases del Dominio
+
+Se recomienda visualizar las siguientes relaciones en el diagrama de clases:
+
+1.  Un **Cliente** puede generar múltiples **Solicitudes**.
+2.  Una **Solicitud** puede dar origen a una o más **Cotizaciones**.
+3.  Una **Cotización** aprobada se convierte en una **Obra**.
+4.  Una **Obra** tiene asignados múltiples **Empleados**.
+5.  El **Personal** interno tiene un **Usuario** asociado para acceder a la gestión de la plataforma.
+<img width="512" height="341" alt="diagrama dominio" src="https://github.com/user-attachments/assets/0bda6480-fefe-4c40-8d5d-9b8dbc393b65" />
+
 
 ### 4.4 Descripción de los componentes
 ---
