@@ -163,11 +163,11 @@ Administradores, Ingenieros de obra, Jefes de proyecto y personal administrativo
 
 ### 5.1 Prototipo
 * [Prototipo Visual del Programa en Figma](https://www.figma.com/make/6OVD5TgVuC7R8EJExe8lyD/Estructura-de-p%C3%A1gina-web?fullscreen=1&t=VgUkgcGOiSuBtrZp-1)
-<img width="1900" height="819" alt="image" src="https://github.com/user-attachments/assets/af55203b-1c62-4991-bea6-c9c20c38ba8d" />
-<img width="1898" height="814" alt="image" src="https://github.com/user-attachments/assets/c93393d4-6777-47ac-a3a1-40765d748b20" />
-<img width="1887" height="815" alt="image" src="https://github.com/user-attachments/assets/1e44acea-2ea1-4746-a58b-cbd65c2258ba" />
-<img width="1892" height="823" alt="image" src="https://github.com/user-attachments/assets/5b6aeb11-c6d3-45c5-b345-8d43e55fddc8" />
-<img width="1894" height="818" alt="image" src="https://github.com/user-attachments/assets/deaf1d68-123a-4da6-a080-fe0dda6b85af" />
+<img width="2000" height="819" alt="image" src="https://github.com/user-attachments/assets/af55203b-1c62-4991-bea6-c9c20c38ba8d" />
+<img width="2000" height="814" alt="image" src="https://github.com/user-attachments/assets/c93393d4-6777-47ac-a3a1-40765d748b20" />
+<img width="2000" height="815" alt="image" src="https://github.com/user-attachments/assets/1e44acea-2ea1-4746-a58b-cbd65c2258ba" />
+<img width="2000" height="823" alt="image" src="https://github.com/user-attachments/assets/5b6aeb11-c6d3-45c5-b345-8d43e55fddc8" />
+<img width="2000" height="818" alt="image" src="https://github.com/user-attachments/assets/deaf1d68-123a-4da6-a080-fe0dda6b85af" />
 
 
 ### 5.2 Prueba de prototipo
