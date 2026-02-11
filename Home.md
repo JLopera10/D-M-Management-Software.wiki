@@ -468,7 +468,52 @@ Los siguientes requisitos definen la calidad y las restricciones de la solución
 *(Insertar diagramas de clases o entidad-relación aquí)*
 
 ### 4.4 Descripción de los componentes
-*(Pendiente de definición)*
+---
+
+#### 1 Web Application Core (Contenedor Principal)
+Gestiona el ciclo de vida de las peticiones HTTP, la seguridad, la autenticación y la lógica de presentación. Es el modulo principal.
+
+* **Tecnología:** Python (Django Framework).
+* **Responsabilidad:** Enrutamiento de URLs, gestión de sesiones de usuario y renderizado de vistas.
+
+Dentro de este núcleo residen los siguientes módulos funcionales:
+
+##### A. Módulo de Catalogo
+Es la cara pública de la aplicación, diseñada para la visualización del catalogo de obras pasadas.
+* **Tecnología:** Django Templates, Django ORM.
+* **Función:** Consultar la base de datos para recuperar metadatos de imágenes y renderizar galerías organizadas para el usuario final.
+
+##### B. Communication System (AI Chatbot Integration)
+Módulo encargado de la interacción inteligente con el cliente.
+* **Tecnología:** SDK de Google Generative AI (`google-generativeai`), JavaScript (Frontend asíncrono).
+* **Función:** Actúa como interfaz de chat. Captura el input del usuario y lo envía al servicio de IA para su "depuración" y estructuración antes de almacenarlo para los administradores.
+
+##### C. Virtualization System
+Subsistema especializado en la ingesta y procesamiento de datos financieros y de proyectos.
+* **Tecnología:** Librerías de análisis de datos (`pandas` / `openpyxl`), Django Forms.
+* **Función:** Permite la carga de archivos `.xlsx`, lee su contenido y lo "virtualiza" en objetos HTML/Python interactivos, eliminando la necesidad de descarga para su lectura.
+
+##### D. Management System
+Panel de administración interna para la gestión de recursos.
+* **Tecnología:** Django Admin / Vistas CRUD personalizadas.
+* **Función:** Permite la gestión (CRUD) de proyectos y empleados. Su función crítica es la asignación de recursos, vinculando **Empleados** a **Proyectos** específicos para el control de operaciones.
+
+---
+
+#### 2.2. Capa de Persistencia y Almacenamiento
+
+##### Database (Base de Datos Relacional)
+* **Tecnología:** SQLite.
+* **Descripción:** Almacena toda la información estructurada del sistema, incluyendo:
+    * Usuarios y perfiles.
+    * Relaciones Proyecto-Empleado.
+    * Historial de chats depurados.
+    * Metadatos de catálogos.
+
+##### File Storage (Sistema de Archivos)
+* **Tecnología:** Local File System (Configuración `MEDIA_ROOT` de Django).
+* **Descripción
+
 
 ### 4.5 Diagrama de componentes del sistema
 ![IMG_20260209_140347](https://github.com/user-attachments/assets/2c85552f-8890-46e8-aa2c-17b137dbe432)
