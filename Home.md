@@ -143,7 +143,266 @@ Administradores, Ingenieros de obra, Jefes de proyecto y personal administrativo
 * [Enlace al Backlog del Proyecto](https://github.com/users/JLopera10/projects/3)
 
 ### 3.3 Sprint 1 Planning
-*(AGREGAR REPRESENTACIÓN TEXTUAL DEL BACKLOG)*
+
+---
+
+#### Épica 1: Portal Corporativo y Captación Inteligente
+
+##### **US-01: Visualización de Portafolio**
+* **Descripción:** Como cliente potencial, quiero ver un catálogo de proyectos pasados con fotos y descripciones para evaluar la experiencia de la empresa.
+* **Lista de tareas:**
+  * [ ] Diseñar el wireframe y mockup de la galería de proyectos (UX).
+  * [ ] Crear modelo de datos `Project` en Django (Backend).
+  * [ ] Crear endpoint API `GET /api/projects/` (Backend).
+  * [ ] Desarrollar componente React para la tarjeta de proyecto (Frontend).
+  * [ ] Implementar grid responsivo para la galería (Frontend).
+  * [ ] Realizar pruebas de carga de imágenes (QA).
+* **Criterios de aceptación:**
+  * Galería con imágenes cargadas dinámicamente.
+  * Tarjetas con título, ubicación y descripción.
+  * Diseño responsivo (Mobile/Desktop).
+* **Estimación:** 5 Puntos
+
+##### **US-02: Filtrado de Proyectos**
+* **Descripción:** Como cliente potencial, quiero filtrar el catálogo por tipo de obra.
+* **Lista de tareas:**
+  * [ ] Agregar campo `category` al modelo de datos (Backend).
+  * [ ] Actualizar endpoint para aceptar query params `?category=x` (Backend).
+  * [ ] Crear componente de UI para selector de filtros (Frontend).
+  * [ ] Implementar lógica de filtrado en el estado de React (Frontend).
+  * [ ] Validar que el filtro vacío muestre todos los proyectos (QA).
+* **Criterios de aceptación:**
+  * Menú desplegable o botones de categoría funcionales.
+  * Actualización de vista sin recarga completa.
+  * Opción "Ver todo" disponible.
+* **Estimación:** 3 Puntos
+
+##### **US-03: Información de la Empresa**
+* **Descripción:** Como visitante, quiero acceder a una sección "Sobre Nosotros".
+* **Lista de tareas:**
+  * [ ] Redactar y validar textos institucionales (Product Owner).
+  * [ ] Diseñar layout de la página informativa (UX).
+  * [ ] Implementar vista estática en React con mapa integrado (Frontend).
+* **Criterios de aceptación:**
+  * Sección visible en menú principal.
+  * Datos de contacto y mapa de Google Maps funcionales.
+* **Estimación:** 2 Puntos
+
+##### **US-04: Interacción con Chatbot IA**
+* **Descripción:** Como cliente, quiero chatear con un asistente virtual para explicar mi proyecto.
+* **Lista de tareas:**
+  * [ ] Configurar credenciales y entorno para API de Gemini (Backend).
+  * [ ] Crear servicio en Django para manejar el contexto de la conversación (Backend).
+  * [ ] Diseñar widget de chat flotante (UX).
+  * [ ] Desarrollar interfaz de chat (burbujas de mensaje, input) (Frontend).
+  * [ ] Conectar interfaz con endpoint de mensajería (Frontend).
+* **Criterios de aceptación:**
+  * Chat flotante accesible.
+  * Respuestas coherentes de la API Gemini.
+  * Historial persistente durante la sesión.
+* **Estimación:** 8 Puntos
+
+##### **US-05: Depuración de Requerimientos**
+* **Descripción:** Como sistema, quiero que la IA haga preguntas para extraer datos clave (m², ubicación).
+* **Lista de tareas:**
+  * [ ] Diseñar el "System Prompt" de Gemini para actuar como experto en construcción (Backend).
+  * [ ] Implementar lógica de extracción de entidades (JSON Parsing) de la respuesta de la IA (Backend).
+  * [ ] Probar diferentes flujos de conversación para asegurar la extracción de datos (QA).
+* **Criterios de aceptación:**
+  * La IA identifica falta de información y repregunta.
+  * El sistema extrae datos estructurados en variables.
+* **Estimación:** 8 Puntos
+
+##### **US-06: Envío de Solicitud Depurada**
+* **Descripción:** Como cliente, quiero confirmar y enviar la información recolectada.
+* **Lista de tareas:**
+  * [ ] Crear modelo `Request` para guardar la solicitud (Backend).
+  * [ ] Crear vista de resumen de datos en el chat (Frontend).
+  * [ ] Implementar botón de confirmación que active el guardado (Frontend/Backend).
+  * [ ] Validar que los datos se guarden correctamente en BD (QA).
+* **Criterios de aceptación:**
+  * Resumen visual de datos antes de enviar.
+  * Guardado exitoso en base de datos.
+* **Estimación:** 3 Puntos
+
+---
+
+#### Épica 2: Gestión de Cotizaciones y Digitalización
+
+##### **US-07: Bandeja de Solicitudes de Proyecto**
+* **Descripción:** Como gerente comercial, quiero ver un listado de solicitudes depuradas.
+* **Lista de tareas:**
+  * [ ] Crear endpoint `GET /api/requests/` con permisos de admin (Backend).
+  * [ ] Diseñar tabla de dashboard administrativo (UX).
+  * [ ] Implementar tabla con paginación en el panel de admin (Frontend).
+* **Criterios de aceptación:**
+  * Tabla con fecha, cliente y resumen.
+  * Estado visible (Pendiente/Cotizado).
+* **Estimación:** 3 Puntos
+
+##### **US-08: Carga de Cotizaciones**
+* **Descripción:** Como estimador, quiero subir un Excel para digitalizar la información.
+* **Lista de tareas:**
+  * [ ] Investigar librería `pandas` o `openpyxl` para lectura de Excel (Backend).
+  * [ ] Crear endpoint de carga de archivos (Backend).
+  * [ ] Implementar lógica de validación de estructura del Excel (Backend).
+  * [ ] Crear componente de "Drag & Drop" para archivos (Frontend).
+* **Criterios de aceptación:**
+  * Soporte .xlsx.
+  * Mapeo correcto de columnas a BD.
+  * Mensaje de error si el formato es inválido.
+* **Estimación:** 8 Puntos
+
+##### **US-09: Visualización de Cotizaciones**
+* **Descripción:** Como gerente, quiero ver los datos del Excel en la web.
+* **Lista de tareas:**
+  * [ ] Crear modelos `Quotation` y `QuotationItem` (Backend).
+  * [ ] Desarrollar vista de detalle de cotización (Frontend).
+  * [ ] Mostrar totales calculados automáticamente (Frontend).
+* **Criterios de aceptación:**
+  * Tabla dinámica de ítems.
+  * Coincidencia exacta con los valores del Excel.
+* **Estimación:** 5 Puntos
+
+##### **US-10: Generación de PDF**
+* **Descripción:** Como administrativo, quiero descargar la cotización en PDF.
+* **Lista de tareas:**
+  * [ ] Integrar librería de generación de PDF (ej. ReportLab o WeasyPrint) (Backend).
+  * [ ] Diseñar plantilla HTML/CSS para el PDF (Frontend/UX).
+  * [ ] Crear botón de descarga en la vista de cotización (Frontend).
+* **Criterios de aceptación:**
+  * PDF con logo y formato profesional.
+  * Descarga automática al hacer clic.
+* **Estimación:** 5 Puntos
+
+##### **US-11: Asociación de Cotización a Proyecto**
+* **Descripción:** Como administrativo, quiero vincular una cotización a una solicitud existente.
+* **Lista de tareas:**
+  * [ ] Modificar modelo `Quotation` para tener llave foránea a `Request` (Backend).
+  * [ ] Agregar selector de cliente en el formulario de carga (Frontend).
+* **Criterios de aceptación:**
+  * Posibilidad de seleccionar cliente al cargar Excel.
+* **Estimación:** 2 Puntos
+
+---
+
+#### Épica 3: Gestión Operativa de Personal y Tareas
+
+##### **US-12: Creación de Proyecto Activo**
+* **Descripción:** Como administrador, quiero crear un proyecto para iniciar la gestión.
+* **Lista de tareas:**
+  * [ ] Crear formulario de alta de proyecto (Frontend).
+  * [ ] Validar campos obligatorios (Backend/Frontend).
+  * [ ] Pruebas de creación de registro (QA).
+* **Criterios de aceptación:**
+  * Formulario con fecha inicio/fin.
+  * Registro exitoso en BD.
+* **Estimación:** 3 Puntos
+
+##### **US-13: Registro de Personal**
+* **Descripción:** Como RRHH, quiero registrar empleados y sus roles.
+* **Lista de tareas:**
+  * [ ] Extender modelo `User` o crear perfil `Employee` (Backend).
+  * [ ] Crear panel de administración de usuarios (Frontend).
+  * [ ] Implementar select de roles (Ingeniero, Obrero, etc.) (Frontend).
+* **Criterios de aceptación:**
+  * CRUD de empleados funcional.
+  * Asignación de rol correcta.
+* **Estimación:** 5 Puntos
+
+##### **US-14: Asignación de Personal**
+* **Descripción:** Como director, quiero asignar empleados a un proyecto.
+* **Lista de tareas:**
+  * [ ] Crear relación ManyToMany entre `Project` y `Employee` (Backend).
+  * [ ] Implementar componente de "Multi-select" o lista de chequeo (Frontend).
+* **Criterios de aceptación:**
+  * Empleado aparece vinculado al proyecto.
+* **Estimación:** 3 Puntos
+
+##### **US-15: Asignación de Tareas y Ayudantes**
+* **Descripción:** Como director, quiero asignar tareas y ayudantes a un trabajador.
+* **Lista de tareas:**
+  * [ ] Crear modelo `Task` (Backend).
+  * [ ] Crear formulario de creación de tarea en el contexto de un proyecto (Frontend).
+  * [ ] Filtrar lista de asignables solo a los empleados del proyecto (Backend).
+* **Criterios de aceptación:**
+  * Tarea contiene descripción y fecha.
+  * Solo se puede asignar a personal del proyecto.
+* **Estimación:** 5 Puntos
+
+##### **US-16: Reporte de Avance**
+* **Descripción:** Como director, quiero ver el progreso de las tareas asignadas a un proyecto.
+* **Lista de tareas:**
+  * [ ] Implementar endpoint `PATCH /api/tasks/{id}/complete` (Backend).
+  * [ ] Agregar checkbox interactivo en la lista de tareas (Frontend).
+  * [ ] Feedback visual de tarea completada (tachado o color verde) (UX/Frontend).
+* **Criterios de aceptación:**
+  * Cambio de estado persistente.
+  * Registro de fecha/hora de finalización.
+* **Estimación:** 2 Puntos
+
+##### **US-17: Monitoreo de Tareas y Ayudantes**
+* **Descripción:** Como director, quiero ver un tablero de estado de tareas.
+* **Lista de tareas:**
+  * [ ] Crear vista de reporte con gráfico de barras (Librería de charts) (Frontend).
+  * [ ] Agrupar tareas por estado (Pendiente vs Completada) (Backend).
+* **Criterios de aceptación:**
+  * Visualización clara del porcentaje de avance.
+* **Estimación:** 5 Puntos
+
+---
+
+#### Épica 4: Administración y Seguridad
+
+##### **US-18: Inicio de Sesión Seguro**
+* **Descripción:** Como usuario, quiero ingresar con mis credenciales.
+* **Lista de tareas:**
+  * [ ] Configurar JWT (JSON Web Tokens) en Django (Backend).
+  * [ ] Crear pantalla de Login (Frontend).
+  * [ ] Manejar almacenamiento seguro del token en navegador (Frontend).
+* **Criterios de aceptación:**
+  * Validación correcta de usuario/pass.
+  * Redirección al home tras login.
+* **Estimación:** 5 Puntos
+
+##### **US-19: Control de Acceso**
+* **Descripción:** Como admin, quiero restringir vistas según rol.
+* **Lista de tareas:**
+  * [ ] Crear decoradores de permisos en Django (Backend).
+  * [ ] Implementar "Protected Routes" en React Router (Frontend).
+  * [ ] Pruebas de seguridad: intentar acceder a admin siendo obrero (QA).
+* **Criterios de aceptación:**
+  * Error 403 en accesos no autorizados.
+  * Menú se adapta según el rol.
+* **Estimación:** 5 Puntos
+
+##### **US-20: Dashboard de Proyectos**
+* **Descripción:** Como dueño, quiero un resumen del negocio.
+* **Lista de tareas:**
+  * [ ] Crear endpoints de métricas (total proyectos, alertas) (Backend).
+  * [ ] Componer dashboard con widgets resumen (Frontend).
+* **Criterios de aceptación:**
+  * Carga rápida de métricas clave.
+* **Estimación:** 3 Puntos
+
+##### **US-21: Gestión de Perfil de Usuario**
+* **Descripción:** Como usuario, quiero actualizar mi contraseña.
+* **Lista de tareas:**
+  * [ ] Endpoint de cambio de password (Backend).
+  * [ ] Formulario de perfil de usuario (Frontend).
+* **Criterios de aceptación:**
+  * Validación de contraseña actual y nueva.
+* **Estimación:** 2 Puntos
+
+##### **US-22: Logout**
+* **Descripción:** Como usuario, quiero cerrar sesión.
+* **Lista de tareas:**
+  * [ ] Implementar acción de limpiar tokens en cliente (Frontend).
+  * [ ] Redirección al login (Frontend).
+* **Criterios de aceptación:**
+  * Imposibilidad de volver atrás tras logout.
+* **Estimación:** 1 Punto
+
 
 ---
 
