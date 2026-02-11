@@ -47,7 +47,9 @@ Administradores, Ingenieros de obra, Jefes de proyecto y personal administrativo
 * **Hardware:** Dispositivos móviles (clientes) y Computadores de escritorio/portátiles (personal interno).
 
 #### Diagrama de Contexto
-* ![alt](https://imgur.com/rBZyukc)
+* 
+<img width="1879" height="1211" alt="image" src="https://github.com/user-attachments/assets/633da367-4752-4ad3-881b-013d132b5ac6" />
+
 
 ### 1.4 Descripción del proceso de interacción
 
