@@ -131,7 +131,13 @@ Administradores, Ingenieros de obra, Jefes de proyecto y personal administrativo
 ## 3. User Story Mapping y Backlog del Producto
 
 ### 3.1 Story Mapping
-*(AGREGAR IMAGEN DEL STORY MAPPING)*
+* [Miro del Story Mapping](https://miro.com/welcomeonboard/UFFxVHQzWFhhd2FpVG9PZTZzMEx2ZTZVQmZxSjVETGVJcEZZVFBkeXlnQnJHZFhzdXpLTWNDN2hRc2lZNnAyVjd2c2g2US9kZmNZVkQxK2FiNThyL0JYdkd0R28rZXoxZWo5NDNCWkNTZGI5UkVjMUs3UGhxWXFYN3JqdlNLQ1dhWWluRVAxeXRuUUgwWDl3Mk1qRGVRPT0hdjE=?share_link_id=419149775394)
+
+<img width="1265" height="1127" alt="Screenshot_2026-02-11-12-51-56-939_org mozilla firefox" src="https://github.com/user-attachments/assets/98f30954-2833-4b65-91ba-c1708e5935cb" />
+<img width="1226" height="861" alt="Screenshot_2026-02-11-12-52-05-902_org mozilla firefox" src="https://github.com/user-attachments/assets/ee2e0745-6358-4d61-88a1-0d75a4d4231a" />
+<img width="1669" height="884" alt="Screenshot_2026-02-11-12-52-12-910_org mozilla firefox" src="https://github.com/user-attachments/assets/70073063-b9cd-483e-9395-613347e3b859" />
+<img width="1276" height="885" alt="Screenshot_2026-02-11-12-52-20-057_org mozilla firefox" src="https://github.com/user-attachments/assets/a8bdeba1-c15d-4ae4-ad41-4c6b4a1f035f" />
+
 
 ### 3.2 Backlog
 * [Enlace al Backlog del Proyecto](https://github.com/users/JLopera10/projects/3)
