@@ -413,6 +413,212 @@ Como gerente de proyectos, quiero visualizar los datos del Excel directamente en
 - ⚠ Rendimiento con archivos grandes  
 
 
+### US-11: Asociación de Cotización a Proyecto
+
+**Descripción:**  
+Como sistema, quiero vincular una cotización a una solicitud de cliente o un proyecto iniciado, para mantener la trazabilidad.
+
+#### Casos de prueba asociados
+
+**CP-11.1: Asociación de cotización a solicitud**
+
+- **Dado** que existe una cotización y una solicitud registrada  
+- **Cuando** se realiza la asociación  
+- **Entonces** el sistema debe vincular correctamente ambos elementos  
+
+**Validaciones:**
+- La relación se guarda en base de datos  
+- La cotización queda asociada a la solicitud correcta  
+- No se generan duplicados  
+
+
+
+**CP-11.2: Visualización de la asociación**
+
+- **Dado** que la cotización ya está asociada  
+- **Cuando** se consulta la información  
+- **Entonces** debe reflejar la relación correctamente  
+
+**Validaciones:**
+- La asociación es visible en la interfaz  
+- La información es consistente  
+- Se mantiene la trazabilidad  
+
+
+
+**Resultado de ejecución:**
+
+- ✔ Asociación funcional  
+- ✔ Persistencia de datos correcta  
+- ⚠ Validaciones de integridad mejorables  
+
+
+
+### US-12: Creación de Proyecto Activo
+
+**Descripción:**  
+Como administrador, quiero crear un proyecto en el sistema tras la aprobación, para iniciar la gestión operativa.
+
+#### Casos de prueba asociados
+
+**CP-12.1: Creación de proyecto**
+
+- **Dado** que el usuario accede al formulario de creación  
+- **Cuando** ingresa la información requerida  
+- **Entonces** el sistema debe registrar el proyecto  
+
+**Validaciones:**
+- Campos obligatorios completos  
+- Registro exitoso en base de datos  
+- Confirmación al usuario  
+
+
+
+**CP-12.2: Validación de campos**
+
+- **Dado** que existen campos obligatorios  
+- **Cuando** el usuario omite información  
+- **Entonces** el sistema debe impedir el registro  
+
+**Validaciones:**
+- Mensajes de error claros  
+- No se crea el proyecto  
+- Validaciones consistentes  
+
+
+
+**Resultado de ejecución:**
+
+- ✔ Creación funcional  
+- ✔ Validaciones básicas implementadas  
+- ⚠ Mensajes de error mejorables  
+
+---
+
+### US-13: Registro de Personal
+
+**Descripción:**  
+Como administrador, quiero agregar empleados al sistema con sus roles técnicos, para tenerlos disponibles para asignación.
+
+#### Casos de prueba asociados
+
+**CP-13.1: Registro de empleado**
+
+- **Dado** que el administrador accede al formulario  
+- **Cuando** ingresa los datos del empleado  
+- **Entonces** el sistema debe registrarlo correctamente  
+
+**Validaciones:**
+- Datos guardados en base de datos  
+- Rol asignado correctamente  
+- Confirmación de registro  
+
+
+
+**CP-13.2: Validación de datos de entrada**
+
+- **Dado** que el formulario requiere datos obligatorios  
+- **Cuando** el usuario ingresa datos inválidos o incompletos  
+- **Entonces** el sistema debe mostrar errores  
+
+**Validaciones:**
+- Validación de campos  
+- Mensajes claros  
+- Prevención de registros inválidos  
+
+
+
+**Resultado de ejecución:**
+
+- ✔ Registro funcional  
+- ✔ Asignación de roles correcta  
+- ⚠ Validaciones más estrictas necesarias  
+
+---
+
+### US-14: Asignación de Personal
+
+**Descripción:**  
+Como director de obra, quiero asignar empleados a un proyecto, para definir quién trabaja en él.
+
+#### Casos de prueba asociados
+
+**CP-14.1: Asignación de empleados**
+
+- **Dado** que existen empleados y proyectos registrados  
+- **Cuando** se asignan empleados a un proyecto  
+- **Entonces** el sistema debe guardar la relación  
+
+**Validaciones:**
+- Asociación correcta en base de datos  
+- Empleados vinculados al proyecto  
+- Persistencia de la información  
+
+
+
+**CP-14.2: Visualización de asignación**
+
+- **Dado** que los empleados están asignados  
+- **Cuando** se consulta el proyecto  
+- **Entonces** deben visualizarse los empleados asociados  
+
+**Validaciones:**
+- Lista correcta de empleados  
+- Información consistente  
+- Interfaz clara  
+
+
+
+**Resultado de ejecución:**
+
+- ✔ Asignación funcional  
+- ✔ Relación persistente  
+- ⚠ Mejora en visualización requerida  
+
+
+
+### US-15: Asignación de Tareas y Ayudantes
+
+**Descripción:**  
+Como director de obra, quiero asignar tareas específicas y un ayudante determinado a un trabajador vinculado a un proyecto para gestionar el personal correctamente.
+
+#### Casos de prueba asociados
+
+**CP-15.1: Creación de tarea**
+
+- **Dado** que el usuario accede al módulo de tareas  
+- **Cuando** crea una tarea con información válida  
+- **Entonces** el sistema debe registrarla  
+
+**Validaciones:**
+- Tarea creada correctamente  
+- Información almacenada  
+- Confirmación visible  
+
+
+
+**CP-15.2: Asignación de trabajador y ayudante**
+
+- **Dado** que existen empleados asociados al proyecto  
+- **Cuando** se asigna una tarea  
+- **Entonces** el sistema debe vincular trabajador y ayudante  
+
+**Validaciones:**
+- Solo empleados del proyecto son asignables  
+- Relación correcta  
+- Persistencia en base de datos  
+
+
+
+**Resultado de ejecución:**
+
+- ✔ Creación de tareas funcional  
+- ✔ Asignación correcta de personal  
+- ⚠ Validaciones de asignación mejorables  
+
+
+
+
 
 ### 4.3 Ejecución de pruebas
 Las pruebas fueron ejecutadas en un entorno local de desarrollo, validando el comportamiento del sistema en condiciones normales de uso.
