@@ -130,7 +130,7 @@ Adicionalmente, se garantizó la trazabilidad entre:
 
 ### 4.2 Casos de prueba por historia de usuario
 
-#### US-01: Visualización de Portafolio
+### US-01: Visualización de Portafolio
 
 **Descripción:**  
 Como cliente potencial, quiero ver un catálogo de proyectos pasados con fotos y descripciones, para evaluar si la experiencia de la empresa se ajusta a lo que necesito.
@@ -167,7 +167,7 @@ Como cliente potencial, quiero ver un catálogo de proyectos pasados con fotos y
 - ⚠ Posibles inconsistencias en tamaños de tarjetas  
 
 
-#### US-02: Filtrado de Proyectos
+### US-02: Filtrado de Proyectos
 
 **Descripción:**  
 Como cliente potencial, quiero poder filtrar el catálogo por tipo de obra para encontrar ejemplos similares a mi necesidad.
@@ -204,7 +204,7 @@ Como cliente potencial, quiero poder filtrar el catálogo por tipo de obra para 
 - ⚠ Falta de feedback visual claro al aplicar filtro  
 
 
-#### US-03: Información de la Empresa
+### US-03: Información de la Empresa
 
 **Descripción:**  
 Como visitante de la web, quiero acceder a una sección informativa de la empresa, para conocer su trayectoria, ubicación y descripciones generales.
@@ -241,7 +241,7 @@ Como visitante de la web, quiero acceder a una sección informativa de la empres
 - ⚠ Posibles mejoras en diseño responsive  
 
 
-#### US-04: Interacción con Chatbot IA
+### US-04: Interacción con Chatbot IA
 
 **Descripción:**  
 Como cliente interesado, quiero iniciar una conversación con un asistente virtual basado en IA, para explicar mi idea de proyecto en lenguaje natural.
@@ -289,6 +289,130 @@ Como cliente interesado, quiero iniciar una conversación con un asistente virtu
 - ✔ Envío y recepción de mensajes  
 - ⚠ Respuestas inconsistentes en algunos casos  
 - ⚠ Falta de estructuración de datos en backend  
+
+### US-07: Bandeja de Solicitudes de Proyecto
+
+**Descripción:**  
+Como gerente comercial, quiero ver un listado de las solicitudes depuradas por la IA para poder proseguir con el proceso de iniciación del proyecto.
+
+#### Casos de prueba asociados
+
+**CP-07.1: Visualización de solicitudes**
+
+- **Dado** que existen solicitudes registradas en el sistema  
+- **Cuando** el usuario accede a la bandeja de solicitudes  
+- **Entonces** el sistema debe mostrar un listado de solicitudes  
+
+**Validaciones:**
+- Se muestran múltiples registros  
+- Cada solicitud contiene información básica (fecha, cliente, resumen)  
+- No hay errores de carga  
+
+
+
+**CP-07.2: Visualización de estado de solicitud**
+
+- **Dado** que las solicitudes tienen un estado asociado  
+- **Cuando** el usuario visualiza la bandeja  
+- **Entonces** debe poder identificar el estado de cada solicitud  
+
+**Validaciones:**
+- El estado es visible (Pendiente, Cotizado, etc.)  
+- El estado corresponde a la información almacenada  
+- La visualización es clara para el usuario  
+
+
+**Resultado de ejecución:**
+
+- ✔ Listado de solicitudes funcional  
+- ✔ Información básica visible  
+- ⚠ Posibles mejoras en paginación o rendimiento con muchos registros  
+
+
+
+### US-08: Carga de Cotizaciones
+
+**Descripción:**  
+Como estimador de costos, quiero subir un archivo Excel al sistema, para digitalizar la información automáticamente.
+
+#### Casos de prueba asociados
+
+**CP-08.1: Carga de archivo Excel válido**
+
+- **Dado** que el usuario tiene un archivo Excel válido  
+- **Cuando** lo carga en el sistema  
+- **Entonces** el sistema debe procesar el archivo correctamente  
+
+**Validaciones:**
+- El archivo es aceptado (.xlsx)  
+- Se procesa sin errores  
+- Se genera la información correspondiente en el sistema  
+
+
+
+**CP-08.2: Validación de formato de archivo**
+
+- **Dado** que el archivo no cumple con la estructura esperada  
+- **Cuando** el usuario intenta cargarlo  
+- **Entonces** el sistema debe mostrar un mensaje de error  
+
+**Validaciones:**
+- Se detecta el formato inválido  
+- Se muestra mensaje claro al usuario  
+- No se procesa información incorrecta  
+
+
+
+**Resultado de ejecución:**
+
+- ✔ Carga de archivos funcional  
+- ✔ Procesamiento correcto en casos válidos  
+- ⚠ Errores cuando el formato no coincide exactamente  
+- ⚠ Mensajes de error mejorables  
+
+
+
+### US-09: Visualización de Cotizaciones
+
+**Descripción:**  
+Como gerente de proyectos, quiero visualizar los datos del Excel directamente en la web, para revisarlos rápidamente.
+
+#### Casos de prueba asociados
+
+**CP-09.1: Visualización de cotización**
+
+- **Dado** que existe una cotización cargada en el sistema  
+- **Cuando** el usuario accede a su visualización  
+- **Entonces** debe ver los datos estructurados en la interfaz  
+
+**Validaciones:**
+- Los datos se muestran en formato tabular  
+- La información coincide con el archivo original  
+- La interfaz es clara y legible  
+
+
+
+**CP-09.2: Cálculo de totales**
+
+- **Dado** que la cotización contiene múltiples ítems  
+- **Cuando** se visualiza la información  
+- **Entonces** el sistema debe calcular y mostrar los totales correctamente  
+
+**Validaciones:**
+- Totales correctos  
+- Coincidencia con el Excel  
+- Actualización automática  
+
+
+
+**Resultado de ejecución:**
+
+- ✔ Visualización correcta de datos  
+- ✔ Coincidencia con información del Excel  
+- ⚠ Posibles mejoras en presentación visual  
+- ⚠ Rendimiento con archivos grandes  
+
+
 
 ### 4.3 Ejecución de pruebas
 Las pruebas fueron ejecutadas en un entorno local de desarrollo, validando el comportamiento del sistema en condiciones normales de uso.
