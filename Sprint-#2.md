@@ -123,15 +123,8 @@ Costos asociados al número de clientes, uso del sistema y consumo del chatbot.
 
 ### Matriz de Riesgos
 
-| PROBABILIDAD / IMPACTO | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
-|---|---|---|---|---|---|
-| **Seguro** | — | — | R5, R10 | — | — |
-| **Muy Probable** | — | R20 | R13 | R3 | R4 |
-| **Posible** | R16, R17 | R9 | R7, R14, R15, R18, R19 | R2, R11, R21 | R8, R12 |
-| **Poco Probable** | — | R1 | R22 | R6 | — |
-| **Raro** | — | — | — | — | — |
+<img width="972" height="415" alt="image" src="https://github.com/user-attachments/assets/990cdfb4-3a60-46ba-97ea-c813f7a2d326" />
 
-> **Leyenda:** 🟩 Riesgo Mínimo &nbsp;|&nbsp; 🟢 Riesgo Bajo &nbsp;|&nbsp; 🟡 Riesgo Moderado &nbsp;|&nbsp; 🟠 Riesgo Alto &nbsp;|&nbsp; 🔴 Riesgo Extremo
 
 ---
 
