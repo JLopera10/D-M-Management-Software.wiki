@@ -14,7 +14,7 @@
   - [Protocolo de Pruebas de Usabilidad](#protocolo-de-pruebas-de-usabilidad--dm-management-software)
   - [Estrategia de Pruebas Automáticas](#estrategia-de-pruebas-automáticas)
 
-#Finanzas
+# Finanzas
 ## Presupuesto Pre-Operativo
 
 **Duración total del proyecto:** 4 meses | **Dedicación:** Medio tiempo (20 h/sem)
