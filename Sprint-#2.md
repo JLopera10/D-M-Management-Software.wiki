@@ -56,7 +56,7 @@
 
 ---
 
-## Presupuesto de la Operación
+# Presupuesto de la Operación
 
 Una vez establecido el presupuesto para desarrollar el producto, se presenta el costo estimado de su distribución, venta y uso operativo. Se detallan los costos fijos y variables para mantener la operación.
 
@@ -92,9 +92,9 @@ Costos asociados al número de clientes, uso del sistema y consumo del chatbot.
 
 ---
 
-## Gestión de Riesgos
+# Gestión de Riesgos
 
-### Lista de Riesgos Identificados
+## Lista de Riesgos Identificados
 
 | CÓDIGO | RIESGO | DESCRIPCIÓN |
 |---|---|---|
