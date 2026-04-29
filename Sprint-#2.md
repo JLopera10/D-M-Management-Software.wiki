@@ -15,7 +15,7 @@
 | | Frontend Developer (3 meses) | Mes | $3.000.000 | 3 | $9.000.000 |
 | | Product Owner (suministrado por cliente) | Mes | $0 | 4 | $0 |
 | **Subtotal Personal** | | | | | **$48.700.000** |
-| **EQUIPOS** | Computadores de desarrollo (uso proporcional) | Unidad | $600.000 | 5 | $3.000.000 |
+| **EQUIPOS** | Computadores de desarrollo | Unidad | $600.000 | 5 | $3.000.000 |
 | | Periféricos y accesorios | Unidad | $150.000 | 5 | $750.000 |
 | **Subtotal Equipos** | | | | | **$3.750.000** |
 | **LICENCIAS Y ACTIVOS DIGITALES** | Dominio web (.com) | Unidad | $70.000 | 1 | $70.000 |
