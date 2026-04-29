@@ -231,3 +231,97 @@ Costos asociados al número de clientes, uso del sistema y consumo del chatbot.
 | **Observaciones del evaluador** | • Registrar dudas frecuentes de los usuarios. <br> • Identificar puntos donde los usuarios se detienen o presentan confusión. <br> • Detectar problemas de navegación, accesibilidad o comprensión visual. <br> • Registrar comentarios espontáneos realizados durante la prueba. |
 | **Resultados esperados** | • Los usuarios completan la mayoría de tareas sin asistencia. <br> • El chatbot facilita la recolección de información inicial. <br> • Los administradores logran gestionar información sin dificultad significativa. <br> • La plataforma presenta una experiencia intuitiva y consistente. |
 | **Acciones posteriores** | • Corregir problemas de navegación identificados. <br> • Optimizar flujos complejos o poco intuitivos. <br> • Ajustar mensajes, formularios y elementos visuales según retroalimentación obtenida. <br> • Repetir pruebas después de aplicar mejoras críticas. |
+
+
+# **Estrategia de Pruebas Automáticas – Historias de Usuario US-01 a US-05**
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|---|---|---|
+| **US-01 – Visualización de Portafolio (Carga de proyectos desde backend)** | Pruebas de Integración | Se valida la correcta comunicación entre React y la API de Django para obtener el listado de proyectos, incluyendo imágenes, títulos y descripciones almacenadas en PostgreSQL. |
+| **US-01 – Visualización de Portafolio (Renderizado de tarjetas de proyecto)** | Pruebas Unitarias | Permite verificar que cada componente visual renderice correctamente la información recibida y maneje estados vacíos o errores de carga. |
+| **US-01 – Visualización de Portafolio (Navegación completa del usuario)** | Pruebas E2E | Se valida el flujo completo desde que el usuario ingresa al catálogo hasta que visualiza detalles de un proyecto específico. |
+| **US-01 – Flujo alternativo: fallo de carga de proyectos** | Pruebas de Escenarios | Permite verificar que el sistema muestre mensajes adecuados cuando la API no responde o no existen proyectos registrados. |
+| **US-02 – Filtrado de Proyectos (Lógica de filtrado por categoría)** | Pruebas Unitarias | Se valida que el algoritmo de filtrado muestre únicamente los proyectos correspondientes al tipo de obra seleccionado. |
+| **US-02 – Filtrado de Proyectos (Integración filtro + backend)** | Pruebas de Integración | Permite comprobar que los filtros aplicados desde frontend generen correctamente las consultas hacia el backend y devuelvan resultados válidos. |
+| **US-02 – Filtrado de Proyectos (Experiencia completa del filtrado)** | Pruebas E2E | Se valida el comportamiento del usuario al seleccionar filtros, cambiar categorías y limpiar filtros activos. |
+| **US-02 – Flujo alternativo: filtro sin resultados** | Pruebas de Escenarios | Permite comprobar que el sistema informe correctamente cuando no existan proyectos asociados al filtro seleccionado. |
+| **US-03 – Información de la Empresa (Renderizado de contenido institucional)** | Pruebas Unitarias | Se valida que los componentes de la sección “Sobre Nosotros” carguen correctamente textos, imágenes y elementos informativos. |
+| **US-03 – Información de la Empresa (Disponibilidad de la página)** | Pruebas E2E | Se valida que los usuarios puedan acceder correctamente a la sección desde la navegación principal de la plataforma. |
+| **US-03 – Integración de contenido administrativo** | Pruebas de Integración | Permite verificar que la información administrada desde backend se visualice correctamente en frontend. |
+| **US-03 – Flujo alternativo: contenido incompleto** | Pruebas de Escenarios | Permite validar el comportamiento del sistema cuando existan campos vacíos, imágenes faltantes o errores en el contenido institucional. |
+| **US-04 – Interacción con Chatbot IA (Conexión con Gemini API)** | Pruebas de Integración | Se valida la correcta comunicación entre Django y la API de Gemini, incluyendo envío y recepción de mensajes. |
+| **US-04 – Interacción con Chatbot IA (Manejo del estado del chat)** | Pruebas Unitarias | Permite validar el manejo de mensajes, historial de conversación y actualización del estado visual del chat en React. |
+| **US-04 – Conversación completa cliente-chatbot** | Pruebas E2E | Se valida el flujo completo desde que el usuario inicia el chat hasta recibir respuestas de la IA. |
+| **US-04 – Flujo alternativo: falla en la API Gemini** | Pruebas de Escenarios | Permite verificar que el sistema maneje correctamente errores de conexión, tiempos de espera o respuestas inválidas de la IA. |
+| **US-05 – Depuración de Requerimientos (Extracción de datos clave)** | Pruebas de Propiedades | Permite validar que el sistema identifique correctamente atributos como área, ubicación y presupuesto en múltiples formatos de entrada. |
+| **US-05 – Depuración de Requerimientos (Lógica conversacional)** | Pruebas Unitarias | Se valida que la IA formule preguntas adicionales cuando falten datos importantes dentro de la conversación. |
+| **US-05 – Flujo completo de depuración conversacional** | Pruebas E2E | Permite comprobar que el chatbot recopile progresivamente toda la información requerida antes de finalizar la solicitud. |
+| **US-05 – Flujo alternativo: respuestas ambiguas o incompletas** | Pruebas de Escenarios | Se valida que el chatbot detecte información insuficiente y solicite aclaraciones adicionales al usuario antes de continuar. |
+| **US-06 – Envío de Solicitud Depurada (Validación de datos antes del envío)** | Pruebas Unitarias | Permite validar que el formulario verifique correctamente la existencia y formato de los datos recolectados por el chatbot antes de enviarlos al backend. |
+| **US-06 – Persistencia de solicitudes en base de datos** | Pruebas de Integración | Se valida la correcta comunicación entre frontend, backend y PostgreSQL para almacenar solicitudes de proyectos. |
+| **US-06 – Flujo completo de confirmación y envío** | Pruebas E2E | Permite validar todo el proceso desde la confirmación de datos por parte del cliente hasta el almacenamiento exitoso de la solicitud. |
+| **US-06 – Flujo alternativo: información incompleta o inválida** | Pruebas de Escenarios | Se valida que el sistema impida enviar solicitudes incompletas y muestre mensajes de error adecuados. |
+| **US-07 – Bandeja de Solicitudes de Proyecto (Consulta de solicitudes)** | Pruebas de Integración | Permite validar la obtención correcta de solicitudes almacenadas desde PostgreSQL hacia la interfaz administrativa. |
+| **US-07 – Renderizado de bandeja de solicitudes** | Pruebas Unitarias | Se verifica que las tablas, tarjetas o listas de solicitudes se rendericen correctamente con sus respectivos estados y datos. |
+| **US-07 – Navegación y visualización administrativa completa** | Pruebas E2E | Permite comprobar el flujo completo del gerente comercial al ingresar y revisar solicitudes depuradas. |
+| **US-07 – Flujo alternativo: bandeja vacía** | Pruebas de Escenarios | Se valida el comportamiento del sistema cuando no existen solicitudes registradas. |
+| **US-08 – Carga de Cotizaciones (Carga de archivo Excel)** | Pruebas Unitarias | Permite validar formatos permitidos, tamaño de archivo y restricciones antes del procesamiento del Excel. |
+| **US-08 – Procesamiento del Excel en backend** | Pruebas de Integración | Se valida la correcta lectura y procesamiento del archivo Excel desde Django hacia la base de datos. |
+| **US-08 – Flujo completo de digitalización de cotización** | Pruebas E2E | Permite verificar el proceso completo desde la carga del archivo hasta la visualización de la información digitalizada. |
+| **US-08 – Flujo alternativo: archivo inválido o corrupto** | Pruebas de Escenarios | Se valida que el sistema detecte archivos incorrectos y muestre mensajes claros de error al usuario. |
+| **US-09 – Visualización de Cotizaciones (Consulta de información digitalizada)** | Pruebas de Integración | Permite validar que los datos procesados desde el Excel se recuperen correctamente desde PostgreSQL. |
+| **US-09 – Renderizado de datos de cotización** | Pruebas Unitarias | Se valida que tablas, valores y detalles de cotización se muestren correctamente en frontend. |
+| **US-09 – Flujo completo de consulta de cotización** | Pruebas E2E | Se valida el recorrido completo del gerente desde el acceso a la bandeja hasta la visualización detallada de la cotización. |
+| **US-09 – Flujo alternativo: cotización inexistente o incompleta** | Pruebas de Escenarios | Permite validar el manejo de errores cuando los datos de la cotización no existen o presentan inconsistencias. |
+| **US-10 – Generación de PDF (Construcción del documento PDF)** | Pruebas Unitarias | Se valida que la lógica de generación construya correctamente el PDF con formato, datos y estructura esperada. |
+| **US-10 – Generación de PDF desde backend** | Pruebas de Integración | Permite verificar que Django genere correctamente archivos PDF utilizando la información almacenada en la base de datos. |
+| **US-10 – Descarga completa de cotización en PDF** | Pruebas E2E | Se valida el flujo completo desde la solicitud del usuario hasta la descarga exitosa del documento. |
+| **US-10 – Flujo alternativo: error en generación del PDF** | Pruebas de Escenarios | Permite comprobar que el sistema gestione correctamente errores de generación o archivos corruptos. |
+| **US-11 – Asociación de Cotización a Proyecto (Relación entre entidades)** | Pruebas Unitarias | Se valida la lógica encargada de relacionar correctamente una cotización con una solicitud existente. |
+| **US-11 – Persistencia de asociación en base de datos** | Pruebas de Integración | Permite verificar que las relaciones entre proyectos y cotizaciones se almacenen correctamente en PostgreSQL. |
+| **US-11 – Flujo completo de vinculación administrativa** | Pruebas E2E | Se valida el proceso completo de selección y asociación de una cotización desde la interfaz administrativa. |
+| **US-11 – Flujo alternativo: proyecto inexistente o duplicado** | Pruebas de Escenarios | Permite comprobar que el sistema detecte inconsistencias y evite asociaciones inválidas o repetidas. |
+| **US-12 – Creación de Proyecto Activo (Validación de datos del proyecto)** | Pruebas Unitarias | Permite validar reglas de negocio, campos obligatorios y formatos antes de crear un proyecto activo. |
+| **US-12 – Registro de proyecto en backend y base de datos** | Pruebas de Integración | Se valida la correcta persistencia del proyecto activo en PostgreSQL mediante las APIs de Django. |
+| **US-12 – Flujo completo de creación de proyecto** | Pruebas E2E | Permite verificar el recorrido completo del administrador desde el formulario hasta la creación exitosa del proyecto. |
+| **US-12 – Flujo alternativo: datos incompletos o duplicados** | Pruebas de Escenarios | Se valida que el sistema impida registrar proyectos con información inválida o repetida. |
+| **US-13 – Registro de Personal (Validación de datos de empleados)** | Pruebas Unitarias | Permite validar reglas de negocio, campos obligatorios, formatos de correo, identificación y restricciones antes de registrar un empleado. |
+| **US-13 – Persistencia de empleados en base de datos** | Pruebas de Integración | Se valida la correcta comunicación entre frontend, backend y PostgreSQL para almacenar información del personal. |
+| **US-13 – Flujo completo de registro de empleados** | Pruebas E2E | Permite verificar el proceso completo desde el diligenciamiento del formulario hasta la creación exitosa del empleado. |
+| **US-13 – Flujo alternativo: empleado duplicado o datos inválidos** | Pruebas de Escenarios | Se valida que el sistema detecte registros repetidos o información incorrecta y muestre mensajes apropiados. |
+| **US-14 – Asignación de Personal (Lógica de asignación a proyectos)** | Pruebas Unitarias | Permite validar las reglas de asignación de empleados según disponibilidad, rol y proyecto seleccionado. |
+| **US-14 – Relación empleado-proyecto en base de datos** | Pruebas de Integración | Se valida que las asignaciones realizadas desde frontend se almacenen correctamente en PostgreSQL mediante Django. |
+| **US-14 – Flujo completo de asignación de personal** | Pruebas E2E | Permite verificar el recorrido completo del director desde la selección del proyecto hasta la asignación exitosa del personal. |
+| **US-14 – Flujo alternativo: empleado no disponible o proyecto inexistente** | Pruebas de Escenarios | Se valida que el sistema impida asignaciones inválidas y notifique adecuadamente los errores encontrados. |
+| **US-15 – Asignación de Tareas y Ayudantes (Validación de tareas)** | Pruebas Unitarias | Permite validar campos obligatorios, fechas, prioridades y reglas de asignación antes de registrar tareas. |
+| **US-15 – Integración de tareas con empleados y proyectos** | Pruebas de Integración | Se valida la correcta relación entre tareas, trabajadores y ayudantes dentro de la base de datos. |
+| **US-15 – Flujo completo de asignación de tareas** | Pruebas E2E | Permite comprobar el proceso completo de creación, asignación y visualización de tareas dentro del sistema. |
+| **US-15 – Flujo alternativo: conflictos de asignación o datos incompletos** | Pruebas de Escenarios | Se valida que el sistema detecte inconsistencias como tareas duplicadas, empleados ocupados o formularios incompletos. |
+| **US-16 – Reporte de Avance (Cálculo de progreso del proyecto)** | Pruebas Unitarias | Permite validar la lógica encargada de calcular porcentajes de avance y estados de tareas asociadas al proyecto. |
+| **US-16 – Consulta de avances desde backend** | Pruebas de Integración | Se valida que los datos de progreso obtenidos desde PostgreSQL sean consistentes y se reflejen correctamente en frontend. |
+| **US-16 – Flujo completo de visualización de avances** | Pruebas E2E | Permite verificar que el director pueda acceder correctamente al estado general del proyecto y sus tareas. |
+| **US-16 – Flujo alternativo: tareas sin actualizar o datos inconsistentes** | Pruebas de Escenarios | Se valida que el sistema maneje adecuadamente proyectos sin avances registrados o con información incompleta. |
+| **US-17 – Monitoreo de Tareas y Ayudantes (Renderizado del tablero de estado)** | Pruebas Unitarias | Permite validar el comportamiento de componentes visuales como tableros Kanban, estados y listas de tareas. |
+| **US-17 – Integración de estados y tareas en tiempo real** | Pruebas de Integración | Se valida la correcta sincronización de estados de tareas entre frontend, backend y base de datos. |
+| **US-17 – Flujo completo de monitoreo operativo** | Pruebas E2E | Permite comprobar el recorrido completo del director al consultar estados, responsables y progreso de tareas. |
+| **US-17 – Flujo alternativo: tareas sin responsable o estados inválidos** | Pruebas de Escenarios | Se valida que el sistema detecte inconsistencias en la asignación o seguimiento de tareas y muestre alertas adecuadas. |
+| **US-18 – Inicio de Sesión Seguro (Validación de credenciales)** | Pruebas Unitarias | Permite validar reglas de autenticación, formatos de entrada y manejo de credenciales antes de enviar solicitudes al backend. |
+| **US-18 – Autenticación con backend y generación de sesión/token** | Pruebas de Integración | Se valida la correcta comunicación entre React, Django y PostgreSQL para autenticar usuarios y generar tokens o sesiones seguras. |
+| **US-18 – Flujo completo de inicio de sesión** | Pruebas E2E | Permite verificar el proceso completo desde el ingreso de credenciales hasta el acceso exitoso a la plataforma. |
+| **US-18 – Flujo alternativo: credenciales inválidas** | Pruebas de Escenarios | Se valida que el sistema rechace accesos inválidos y muestre mensajes adecuados sin comprometer información sensible. |
+| **US-19 – Control de Acceso (Validación de permisos por rol)** | Pruebas Unitarias | Permite validar la lógica encargada de restringir funcionalidades según el rol del usuario autenticado. |
+| **US-19 – Protección de rutas y APIs** | Pruebas de Integración | Se valida que Django y React restrinjan correctamente el acceso a endpoints y vistas protegidas. |
+| **US-19 – Flujo completo de acceso según rol** | Pruebas E2E | Permite verificar que cada tipo de usuario visualice únicamente las funcionalidades autorizadas. |
+| **US-19 – Flujo alternativo: intento de acceso no autorizado** | Pruebas de Escenarios | Se valida que el sistema bloquee accesos indebidos y redireccione correctamente a páginas seguras o mensajes de error. |
+| **US-20 – Dashboard de Proyectos (Cálculo de métricas y estadísticas)** | Pruebas Unitarias | Permite validar la lógica encargada de calcular indicadores, porcentajes y métricas del negocio. |
+| **US-20 – Integración de información consolidada** | Pruebas de Integración | Se valida que los datos provenientes de múltiples módulos sean recuperados correctamente desde PostgreSQL y procesados por Django. |
+| **US-20 – Flujo completo de visualización del dashboard** | Pruebas E2E | Permite verificar el recorrido completo del dueño o administrador al consultar el resumen general del negocio. |
+| **US-20 – Flujo alternativo: ausencia de datos o métricas inconsistentes** | Pruebas de Escenarios | Se valida el comportamiento del sistema cuando no existen registros suficientes o se presentan inconsistencias en la información mostrada. |
+| **US-21 – Gestión de Perfil de Usuario (Validación de cambio de contraseña)** | Pruebas Unitarias | Permite validar políticas de seguridad como longitud mínima, complejidad y coincidencia de contraseñas. |
+| **US-21 – Actualización de credenciales en backend** | Pruebas de Integración | Se valida que la nueva contraseña sea almacenada correctamente en PostgreSQL utilizando mecanismos seguros de cifrado. |
+| **US-21 – Flujo completo de actualización de perfil** | Pruebas E2E | Permite comprobar el proceso completo desde la edición del perfil hasta la confirmación exitosa del cambio de contraseña. |
+| **US-21 – Flujo alternativo: contraseña incorrecta o inválida** | Pruebas de Escenarios | Se valida que el sistema rechace cambios inválidos y muestre mensajes claros al usuario. |
+| **US-22 – Logout (Cierre seguro de sesión)** | Pruebas Unitarias | Permite validar la eliminación correcta de tokens, sesiones y estados de autenticación en frontend. |
+| **US-22 – Invalidación de sesión en backend** | Pruebas de Integración | Se valida que Django invalide correctamente sesiones o tokens activos al cerrar sesión. |
+| **US-22 – Flujo completo de cierre de sesión** | Pruebas E2E | Permite verificar el proceso completo desde que el usuario solicita cerrar sesión hasta la redirección segura fuera del sistema. |
+| **US-22 – Flujo alternativo: expiración o sesión inválida** | Pruebas de Escenarios | Se valida que el sistema maneje correctamente sesiones expiradas o inválidas sin comprometer la seguridad de la aplicación. |
