@@ -1,10 +1,29 @@
-# Presupuesto Pre-Operativo
+
+## Índice
+
+- [Finanzas](#finanzas)
+  - [Presupuesto Pre-Operativo](#presupuesto-pre-operativo)
+    - [Justificación General del Presupuesto](#justificación-general-del-presupuesto)
+  - [Presupuesto de la Operación](#presupuesto-de-la-operación)
+    - [Costos Fijos](#costos-fijos)
+    - [Costos Variables](#costos-variables)
+- [Gestión de Riesgos](#gestión-de-riesgos)
+  - [Lista de Riesgos Identificados](#lista-de-riesgos-identificados)
+    - [Matriz de Riesgos](#matriz-de-riesgos)
+  - [Matriz RACI de Riesgos](#matriz-raci-de-riesgos)
+  - [Estrategias de Mitigación](#estrategias-de-mitigación)
+- [Pruebas](#pruebas)
+  - [Protocolo de Pruebas de Usabilidad](#protocolo-de-pruebas-de-usabilidad--dm-management-software)
+    - [Información General](#información-general)
+    - [Protocolo](#protocolo)
+  - [Estrategia de Pruebas Automáticas](#estrategia-de-pruebas-automáticas)
+
+#Finanzas
+## Presupuesto Pre-Operativo
 
 **Duración total del proyecto:** 4 meses | **Dedicación:** Medio tiempo (20 h/sem)
 
 ---
-
-## Presupuesto Global
 
 | RUBRO | DESCRIPCIÓN | UNIDAD | COSTO UNIT. (COP) | CANT. | SUBTOTAL (COP) |
 |---|---|---|---:|---:|---:|
@@ -38,7 +57,7 @@
 
 ---
 
-## Justificación General del Presupuesto
+### Justificación General del Presupuesto
 
 **Personal:** El rubro de personal representa el mayor costo del proyecto debido a que incluye las actividades de análisis, diseño, desarrollo, pruebas y gestión del sistema durante los 4 meses de ejecución. Los valores fueron estimados con base en tarifas promedio del mercado colombiano para proyectos de desarrollo de software de medio tiempo.
 
@@ -56,7 +75,7 @@
 
 ---
 
-# Presupuesto de la Operación
+## Presupuesto de la Operación
 
 Una vez establecido el presupuesto para desarrollar el producto, se presenta el costo estimado de su distribución, venta y uso operativo. Se detallan los costos fijos y variables para mantener la operación.
 
@@ -203,9 +222,11 @@ Costos asociados al número de clientes, uso del sistema y consumo del chatbot.
 
 **R22 - Escalabilidad limitada:** Diseñar la arquitectura del sistema de forma modular y desacoplada para facilitar futuras ampliaciones. Adicionalmente, realizar pruebas de carga periódicas y monitorear el comportamiento de la infraestructura para anticipar necesidades de crecimiento.
 
-# Protocolo de Pruebas de Usabilidad – D&M Management Software
+
+#Pruebas 
+## Protocolo de Pruebas de Usabilidad – D&M Management Software
  
-## Información General
+### Información General
  
 | Campo | Descripción |
 |---|---|
@@ -220,7 +241,7 @@ Costos asociados al número de clientes, uso del sistema y consumo del chatbot.
  
 ---
  
-## Protocolo
+### Protocolo
  
 | Categoría | Puntos de revisión / preguntas |
 |---|---|
@@ -233,7 +254,7 @@ Costos asociados al número de clientes, uso del sistema y consumo del chatbot.
 | **Acciones posteriores** | • Corregir problemas de navegación identificados. <br> • Optimizar flujos complejos o poco intuitivos. <br> • Ajustar mensajes, formularios y elementos visuales según retroalimentación obtenida. <br> • Repetir pruebas después de aplicar mejoras críticas. |
 
 
-# **Estrategia de Pruebas Automáticas – Historias de Usuario US-01 a US-05**
+## **Estrategia de Pruebas Automáticas**
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |---|---|---|
