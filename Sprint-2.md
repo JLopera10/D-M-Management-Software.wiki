@@ -1,21 +1,17 @@
+# Proyecto Integrador 2 - Documento Maestro (Sprint 2)
 
-## Índice
+## Tabla de Contenido
 
 - [Finanzas](#finanzas)
   - [Presupuesto Pre-Operativo](#presupuesto-pre-operativo)
-    - [Justificación General del Presupuesto](#justificación-general-del-presupuesto)
   - [Presupuesto de la Operación](#presupuesto-de-la-operación)
-    - [Costos Fijos](#costos-fijos)
-    - [Costos Variables](#costos-variables)
 - [Gestión de Riesgos](#gestión-de-riesgos)
   - [Lista de Riesgos Identificados](#lista-de-riesgos-identificados)
-    - [Matriz de Riesgos](#matriz-de-riesgos)
+  - [Matriz de Riesgos](#matriz-de-riesgos)
   - [Matriz RACI de Riesgos](#matriz-raci-de-riesgos)
   - [Estrategias de Mitigación](#estrategias-de-mitigación)
 - [Pruebas](#pruebas)
   - [Protocolo de Pruebas de Usabilidad](#protocolo-de-pruebas-de-usabilidad--dm-management-software)
-    - [Información General](#información-general)
-    - [Protocolo](#protocolo)
   - [Estrategia de Pruebas Automáticas](#estrategia-de-pruebas-automáticas)
 
 #Finanzas
@@ -140,7 +136,7 @@ Costos asociados al número de clientes, uso del sistema y consumo del chatbot.
 | R21 | Errores humanos en administración | Configuraciones incorrectas o eliminación accidental de información por parte de administradores del sistema. |
 | R22 | Escalabilidad limitada | La arquitectura inicial podría no soportar un crecimiento acelerado de clientes o funcionalidades futuras. |
 
-### Matriz de Riesgos
+## Matriz de Riesgos
 
 <img width="972" height="415" alt="image" src="https://github.com/user-attachments/assets/990cdfb4-3a60-46ba-97ea-c813f7a2d326" />
 
