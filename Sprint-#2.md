@@ -157,7 +157,7 @@ Costos asociados al número de clientes, uso del sistema y consumo del chatbot.
 | R21 | Errores humanos administrativos | C | I | R | C | I | A |
 | R22 | Escalabilidad limitada | I | C | R | C | I | A |
 
-## **ESTRATEGIAS DE MITIGACIÓN**
+## **Estrategias de mitigación**
 
 **R1 - Falla del servidor:** Implementar monitoreo continuo de la infraestructura en AWS mediante alertas automáticas de disponibilidad, consumo de recursos y estado de los servicios. Adicionalmente, configurar respaldos automáticos y políticas de recuperación ante fallos para minimizar el tiempo de inactividad en caso de incidentes.
 
@@ -202,3 +202,32 @@ Costos asociados al número de clientes, uso del sistema y consumo del chatbot.
 **R21 - Errores humanos administrativos:** Implementar validaciones y confirmaciones antes de ejecutar acciones críticas como eliminación o modificación de información importante. Además, restringir funcionalidades sensibles mediante permisos específicos y mantener registros de auditoría sobre acciones administrativas.
 
 **R22 - Escalabilidad limitada:** Diseñar la arquitectura del sistema de forma modular y desacoplada para facilitar futuras ampliaciones. Adicionalmente, realizar pruebas de carga periódicas y monitorear el comportamiento de la infraestructura para anticipar necesidades de crecimiento.
+
+# Protocolo de Pruebas de Usabilidad – D&M Management Software
+ 
+## Información General
+ 
+| Campo | Descripción |
+|---|---|
+| **Nombre del proyecto** | D&M Management Software |
+| **Tipo de sistema** | Plataforma web de gestión empresarial con chatbot inteligente |
+| **Objetivo de la prueba** | Evaluar la facilidad de uso, eficiencia, comprensión y satisfacción de los usuarios al interactuar con la plataforma |
+| **Usuarios objetivo** | Clientes externos, administradores y personal operativo |
+| **Modalidad** | Prueba moderada presencial o remota |
+| **Duración estimada por sesión** | 30 – 45 minutos |
+| **Cantidad estimada de participantes** | 5 – 10 usuarios |
+| **Herramientas de apoyo** | Navegador web, grabación de pantalla, formulario de observaciones y encuesta de satisfacción |
+ 
+---
+ 
+## Protocolo
+ 
+| Categoría | Puntos de revisión / preguntas |
+|---|---|
+| **Tareas** | • ¿Los usuarios logran navegar fácilmente por el portafolio de proyectos? <br> • ¿Los usuarios comprenden cómo iniciar interacción con el chatbot? <br> • ¿Los participantes logran solicitar una cotización sin ayuda? <br> • ¿Los administradores pueden gestionar empleados y obras correctamente? <br> • ¿Las tareas representan procesos reales de clientes y personal interno? <br> • ¿La redacción de las tareas es clara y comprensible para usuarios no técnicos? |
+| **Hipótesis y preguntas** | • Se espera que los usuarios puedan completar las tareas principales sin asistencia externa. <br> • Se espera que el chatbot reduzca el tiempo necesario para recolectar información de un nuevo proyecto. <br> • Se espera que los administradores comprendan fácilmente la gestión de tareas y personal. <br> • ¿Los usuarios entienden claramente la navegación de la plataforma? <br> • ¿La interfaz transmite correctamente la información de servicios y proyectos? <br> • ¿El flujo de generación de cotizaciones es intuitivo? <br> • ¿Los tiempos de ejecución de tareas son adecuados? <br> • ¿Los usuarios se sienten satisfechos con la experiencia general del sistema? <br> • ¿Los errores cometidos por los usuarios son mínimos y recuperables? |
+| **Criterios de evaluación** | • Tiempo promedio para completar cada tarea. <br> • Porcentaje de usuarios que completan exitosamente las tareas. <br> • Cantidad de errores cometidos durante la interacción. <br> • Número de veces que el usuario solicita ayuda. <br> • Nivel de satisfacción reportado al finalizar la prueba. <br> • Facilidad percibida de navegación y comprensión de la interfaz. |
+| **Escenarios de prueba** | • Consultar el portafolio de proyectos. <br> • Iniciar conversación con el chatbot. <br> • Solicitar una cotización proporcionando datos del proyecto. <br> • Iniciar sesión como administrador. <br> • Registrar un empleado. <br> • Asignar personal a una obra. <br> • Actualizar el estado de una tarea u obra. <br> • Consultar reportes básicos del sistema. |
+| **Observaciones del evaluador** | • Registrar dudas frecuentes de los usuarios. <br> • Identificar puntos donde los usuarios se detienen o presentan confusión. <br> • Detectar problemas de navegación, accesibilidad o comprensión visual. <br> • Registrar comentarios espontáneos realizados durante la prueba. |
+| **Resultados esperados** | • Los usuarios completan la mayoría de tareas sin asistencia. <br> • El chatbot facilita la recolección de información inicial. <br> • Los administradores logran gestionar información sin dificultad significativa. <br> • La plataforma presenta una experiencia intuitiva y consistente. |
+| **Acciones posteriores** | • Corregir problemas de navegación identificados. <br> • Optimizar flujos complejos o poco intuitivos. <br> • Ajustar mensajes, formularios y elementos visuales según retroalimentación obtenida. <br> • Repetir pruebas después de aplicar mejoras críticas. |
