@@ -156,3 +156,49 @@ Costos asociados al número de clientes, uso del sistema y consumo del chatbot.
 | R20 | Falta de capacitación del usuario | C | I | I | I | R | A |
 | R21 | Errores humanos administrativos | C | I | R | C | I | A |
 | R22 | Escalabilidad limitada | I | C | R | C | I | A |
+
+## **ESTRATEGIAS DE MITIGACIÓN**
+
+**R1 - Falla del servidor:** Implementar monitoreo continuo de la infraestructura en AWS mediante alertas automáticas de disponibilidad, consumo de recursos y estado de los servicios. Adicionalmente, configurar respaldos automáticos y políticas de recuperación ante fallos para minimizar el tiempo de inactividad en caso de incidentes.
+
+**R2 - Caída de la base de datos:** Configurar respaldos automáticos diarios de PostgreSQL, además de mecanismos de recuperación y replicación para reducir el riesgo de pérdida de información. También se recomienda monitorear el rendimiento de la base de datos y realizar mantenimientos preventivos periódicos.
+
+**R3 - Consumo excesivo de la API Gemini:** Establecer límites de consumo mensual y monitoreo constante de las solicitudes realizadas a la API de Gemini. Optimizar los prompts enviados al chatbot para reducir tokens innecesarios y aplicar validaciones que eviten consultas repetitivas o abusivas por parte de los usuarios.
+
+**R4 - Vulnerabilidades de seguridad:** Implementar autenticación segura, cifrado de contraseñas y manejo adecuado de permisos por roles. Además, realizar revisiones periódicas de seguridad, validación de entradas de usuario y actualizaciones constantes de dependencias para prevenir accesos no autorizados y ataques comunes.
+
+**R5 - Retrasos en el desarrollo:** Dividir el proyecto en entregas parciales y realizar seguimiento semanal del avance mediante metodologías ágiles. Mantener una priorización clara de tareas críticas y reuniones de control para identificar bloqueos tempranamente y redistribuir cargas de trabajo cuando sea necesario.
+
+**R6 - Errores en producción:** Mantener ambientes separados para desarrollo, pruebas y producción, realizando validaciones antes de cada despliegue. Implementar pruebas automáticas y revisiones de código para detectar errores antes de que afecten a los usuarios finales.
+
+**R7 - Problemas de integración frontend-backend:** Definir contratos API claros desde etapas tempranas del proyecto y documentar adecuadamente las estructuras de datos. Realizar pruebas de integración frecuentes entre React y Django para identificar incompatibilidades antes de las fases finales de desarrollo.
+
+**R8 - Pérdida de información:** Automatizar procesos de respaldo en la base de datos y almacenamiento cloud, asegurando copias periódicas de la información crítica. Adicionalmente, implementar controles de acceso y políticas de recuperación que permitan restaurar datos en caso de fallos o eliminaciones accidentales.
+
+**R9 - Baja disponibilidad del equipo:** Mantener documentación técnica actualizada y distribuir el conocimiento entre varios integrantes para evitar dependencia excesiva de una sola persona. También se recomienda planificar tareas con anticipación y establecer mecanismos de comunicación claros para reducir impactos ante ausencias temporales.
+
+**R10 - Cambios de requisitos:** Realizar validaciones frecuentes con el Product Owner y documentar formalmente cualquier cambio solicitado. Además, establecer un control de alcance que permita analizar el impacto de nuevas funcionalidades sobre el tiempo, costo y recursos disponibles del proyecto.
+
+**R11 - Bajo rendimiento del sistema:** Optimizar consultas a la base de datos, reducir cargas innecesarias en el frontend y aplicar mecanismos de caché para mejorar los tiempos de respuesta. Además, monitorear constantemente el consumo de CPU, memoria y almacenamiento en AWS para detectar cuellos de botella antes de que afecten la experiencia del usuario.
+
+**R12 - Dependencia de servicios externos:** Mantener configuraciones de respaldo y mecanismos de contingencia para reducir el impacto de fallos en servicios como AWS o Gemini. También se recomienda monitorear la disponibilidad de estos servicios y diseñar la arquitectura de manera que algunos módulos puedan seguir operando parcialmente ante interrupciones externas.
+
+**R13 - Errores en el chatbot:** Validar continuamente las respuestas generadas por Gemini mediante pruebas funcionales y revisión de escenarios frecuentes. Ajustar prompts y parámetros del modelo para mejorar la precisión de las respuestas y establecer mensajes de contingencia cuando la IA no pueda responder adecuadamente.
+
+**R14 - Problemas de despliegue:** Automatizar el proceso de despliegue utilizando pipelines y configuraciones estandarizadas para reducir errores manuales. Además, mantener ambientes separados de desarrollo, pruebas y producción, permitiendo validar nuevas versiones antes de publicarlas definitivamente.
+
+**R15 - Fallos en pruebas:** Incrementar la cobertura de pruebas unitarias, funcionales y de integración durante todo el ciclo de desarrollo. Complementar esto con revisiones de código y pruebas manuales en funcionalidades críticas para reducir la probabilidad de errores en producción.
+
+**R16 - Sobrecarga del sistema:** Configurar mecanismos de escalabilidad automática en AWS y monitorear constantemente el tráfico y consumo de recursos. También se recomienda optimizar consultas y limitar procesos innecesarios para garantizar estabilidad incluso ante incrementos inesperados de usuarios.
+
+**R17 - Configuración incorrecta de permisos:** Implementar validaciones estrictas de roles y permisos en backend y frontend, además de realizar auditorías periódicas sobre los accesos asignados a cada usuario. Esto permitirá prevenir accesos indebidos a funcionalidades o información sensible.
+
+**R18 - Fallos de autenticación:** Implementar mecanismos robustos de validación de sesiones, manejo seguro de tokens y políticas de recuperación de contraseñas. También es importante realizar pruebas periódicas sobre el flujo de autenticación para detectar errores o vulnerabilidades tempranamente.
+
+**R19 - Incompatibilidad entre versiones:** Mantener un control de versiones claro para dependencias y librerías utilizadas en React, Django y PostgreSQL. Además, utilizar entornos controlados y realizar pruebas de compatibilidad antes de actualizar frameworks o paquetes críticos.
+
+**R20 - Falta de capacitación del usuario:** Elaborar manuales de usuario, guías rápidas y sesiones básicas de capacitación para facilitar la adopción de la plataforma. También se recomienda incluir interfaces intuitivas y mensajes de ayuda dentro del sistema para reducir errores de uso.
+
+**R21 - Errores humanos administrativos:** Implementar validaciones y confirmaciones antes de ejecutar acciones críticas como eliminación o modificación de información importante. Además, restringir funcionalidades sensibles mediante permisos específicos y mantener registros de auditoría sobre acciones administrativas.
+
+**R22 - Escalabilidad limitada:** Diseñar la arquitectura del sistema de forma modular y desacoplada para facilitar futuras ampliaciones. Adicionalmente, realizar pruebas de carga periódicas y monitorear el comportamiento de la infraestructura para anticipar necesidades de crecimiento.
