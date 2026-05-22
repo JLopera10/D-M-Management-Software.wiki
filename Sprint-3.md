@@ -36,6 +36,7 @@
    - 9.6 Seguridad y Buenas Prácticas  
 10. Despliegue de la Aplicación      
 11. Conclusiones Generales  
+12. Presentacion Final
   
 
 ---
@@ -477,10 +478,6 @@ Para utilizar la plataforma se requiere:
 
 ---
 
-# 10. Despliegue de la Aplicación
-
----
-
 # 11. Conclusiones Generales
 
 El desarrollo de D&M Management Software permitió construir una solución funcional y escalable orientada a mejorar los procesos administrativos y operativos de D&M Industrias Metálicas.
@@ -496,4 +493,7 @@ Durante los tres sprints del proyecto se logró:
 
 Las pruebas realizadas demostraron estabilidad funcional y una experiencia de usuario positiva.
 
-La plataforma final centraliza procesos empresariales importantes y representa una solución tecnológica viable para la organización.
+---
+# 12 Presentacion final
+
+[Proyecto Integrador 2 (2).pdf](https://github.com/user-attachments/files/28132387/Proyecto.Integrador.2.2.pdf)
